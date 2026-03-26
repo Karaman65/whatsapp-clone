@@ -1,0 +1,117 @@
+{
+  "id": "fd1397d0-238e-447f-8069-3250b087c2f6",
+  "name": "whatsappclone",
+  "orgId": "5cb62d2d-be52-48ff-b33e-b13eefab38d0",
+  "ownerId": "40340639-b62f-4d35-a744-ef38d8f3ecf1",
+  "keyspaces": [
+    "default_keyspace"
+  ],
+  "environment": "prod",
+  "cloudProvider": "AWS",
+  "createdAt": "2026-03-26T07:45:06.000Z",
+  "lastUsed": "2026-03-26T07:45:06.000Z",
+  "status": "ACTIVE",
+  "regions": [
+    {
+      "name": "us-east-2",
+      "apiEndpoint": "https://fd1397d0-238e-447f-8069-3250b087c2f6-us-east-2.apps.astra.datastax.com",
+      "createdAt": "2026-03-26T07:45:06.000Z"
+    }
+  ],
+  "raw": {
+    "availableActions": [
+      "getCreds",
+      "addDatacenters",
+      "cloneDatabaseFromSnapshot",
+      "terminateDatacenter",
+      "setEngineType",
+      "terminate",
+      "addKeyspace",
+      "removeKeyspace",
+      "suspend",
+      "updateVectorAgent",
+      "getVectorAgentConfig",
+      "hibernate",
+      "migrate"
+    ],
+    "cost": {
+      "costPerDayCents": 0,
+      "costPerDayMRCents": 0,
+      "costPerDayParkedCents": 0,
+      "costPerHourCents": 0,
+      "costPerHourMRCents": 0,
+      "costPerHourParkedCents": 0,
+      "costPerMinCents": 0,
+      "costPerMinMRCents": 0,
+      "costPerMinParkedCents": 0,
+      "costPerMonthCents": 0,
+      "costPerMonthMRCents": 0,
+      "costPerMonthParkedCents": 0,
+      "costPerNetworkGbCents": 0,
+      "costPerReadGbCents": 0.1,
+      "costPerWrittenGbCents": 0.1
+    },
+    "cqlshUrl": "https://fd1397d0-238e-447f-8069-3250b087c2f6-us-east-2.apps.astra.datastax.com/cqlsh",
+    "creationTime": "2026-03-26T07:45:06Z",
+    "dataEndpointUrl": "https://fd1397d0-238e-447f-8069-3250b087c2f6-us-east-2.apps.astra.datastax.com/api/rest",
+    "grafanaUrl": "https://fd1397d0-238e-447f-8069-3250b087c2f6-us-east-2.dashboard.astra.datastax.com/d/cloud/dse-cluster-condensed?refresh=30s&orgId=1&kiosk=tv",
+    "graphqlUrl": "https://fd1397d0-238e-447f-8069-3250b087c2f6-us-east-2.apps.astra.datastax.com/api/graphql",
+    "id": "fd1397d0-238e-447f-8069-3250b087c2f6",
+    "info": {
+      "capacityUnits": 1,
+      "cloudProvider": "AWS",
+      "datacenters": [
+        {
+          "capacityUnits": 1,
+          "cloudAccount": "706273306522",
+          "cloudProvider": "AWS",
+          "dateCreated": "2026-03-26T07:45:06Z",
+          "id": "fd1397d0-238e-447f-8069-3250b087c2f6-1",
+          "isPrimary": true,
+          "name": "dc-1",
+          "region": "us-east-2",
+          "regionClassification": "standard",
+          "regionZone": "na",
+          "requestedNodeCount": 3,
+          "secureBundleInternalUrl": "https://datastax-cluster-config-prod.s3.us-east-2.amazonaws.com/fd1397d0-238e-447f-8069-3250b087c2f6-1/secure-connect-internal-whatsappclone.zip?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIA2AIQRQ76QN3TMV5Y%2F20260326%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20260326T075136Z&X-Amz-Expires=300&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEPf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMiJIMEYCIQDJTOkyU88Psc5aaR1ihkeh6v%2FF7nWqxs5MtJe1njStiAIhAPKRJC2f1L0c5EkTsrsSlv%2FAURRcGHf2bYk%2BBU5lNv2%2FKogFCMD%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQAxoMNjg3NzY2MzQxNjI5IgwvZJLRhWy3lHmK3vQq3AQq%2FR0XvD12Z2xI%2FEWWFR2cS5tbe4XEyHvKvsCrJhxm%2F%2BgmMlaU9WDAOHbffWiRAtw6rXMgJzgheTSjZOzjhHhSke%2F%2FKRJT2KdOZ1bY1UextMOUVhoqdkJcg3%2FAhBO3wVv%2BLCBu8GJd9W0exsktZjlXvIBJXf5gBMSNlU%2BIoeh%2F%2BHHp1jMBP5gwgcqYdjWhRg8IjYVLX8GA%2F1D3iKNRiOVZbe3dvEnzKxba%2B2gQSPUlqcay63N3cbaxpwlBT%2BsedlfvpNlX%2FOKrm8LZjG02unt25t5rblOMjdqVRjYbtYXeLz1K3O6WtYXqGdO%2FFBE18JIqRwKx3qYsTtJ31pabxYCGaXnN8zQywj17yvVSnXz3ZxXS2XwjIblhzaO3mhKSr%2F7YiAFZoVfshx65JdrI37Ob3dobPVCKeWDC145Wte5VPJ%2Fr9p9khCXmJ9hCfa5BM3EH2V2Vz1wfKjTBNW6%2FKkFMXXzVjJvLksRqW3vWdPOdG7%2BH%2FI0ZCm00yqDIkPA0WD4JUkkLZa6YsxTucXs5YdpmFoXvPA%2BdOhDyttkLziTn%2BSTvxeQ%2FJbe7vi%2BPundWuTRqUJcKSv6KwU3jKvkiDfMEzYvm405gXYN6CCxIIDIsqYZ%2BH%2B5lVvDGpORtSANDgNBV6glz8TXhym5ueXcU%2BO8d6k9Qtu2C3XJAtoOhWN86HqcOPFYK3RcAnzpqArA%2FmYFilrMZ9k3tluYeR92hSkGRowmqUF%2B7zFvNBnqXu1%2BXgLpMzx3CO2T8htywrc6tjA68c%2FRw3hb8rdFsuoFkmJRp7Xp5mpGgTggOrppMMKW7k84GOpcB0SGKn5JY%2FULA%2FAPvwqQW%2FUBnv9vn9yZPu7Otz3ssukitvtg31LEvU0IlXuo9GYwmnr1%2Bs8ACGI9%2BtX8qB8Yz8QLnDNhh4KSla5%2FwDSdjpVNZWZQapvePmO0itp%2B6C1f8%2FoGuIWP6KCsSCUD%2FfpJM6F26Ja9BOr7kpOpWcd4Ju1tKaZ4x6BwYemVlUWZRVLyPPCo1Bh2fRg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=e81259544918bc0b1a502fb2f9160ceb568fc6270a94ac76b692561b49fe399a",
+          "secureBundleMigrationProxyInternalUrl": "https://datastax-cluster-config-prod.s3.us-east-2.amazonaws.com/fd1397d0-238e-447f-8069-3250b087c2f6-1/secure-connect-proxy-internal-whatsappclone.zip?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIA2AIQRQ76QN3TMV5Y%2F20260326%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20260326T075136Z&X-Amz-Expires=300&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEPf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMiJIMEYCIQDJTOkyU88Psc5aaR1ihkeh6v%2FF7nWqxs5MtJe1njStiAIhAPKRJC2f1L0c5EkTsrsSlv%2FAURRcGHf2bYk%2BBU5lNv2%2FKogFCMD%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQAxoMNjg3NzY2MzQxNjI5IgwvZJLRhWy3lHmK3vQq3AQq%2FR0XvD12Z2xI%2FEWWFR2cS5tbe4XEyHvKvsCrJhxm%2F%2BgmMlaU9WDAOHbffWiRAtw6rXMgJzgheTSjZOzjhHhSke%2F%2FKRJT2KdOZ1bY1UextMOUVhoqdkJcg3%2FAhBO3wVv%2BLCBu8GJd9W0exsktZjlXvIBJXf5gBMSNlU%2BIoeh%2F%2BHHp1jMBP5gwgcqYdjWhRg8IjYVLX8GA%2F1D3iKNRiOVZbe3dvEnzKxba%2B2gQSPUlqcay63N3cbaxpwlBT%2BsedlfvpNlX%2FOKrm8LZjG02unt25t5rblOMjdqVRjYbtYXeLz1K3O6WtYXqGdO%2FFBE18JIqRwKx3qYsTtJ31pabxYCGaXnN8zQywj17yvVSnXz3ZxXS2XwjIblhzaO3mhKSr%2F7YiAFZoVfshx65JdrI37Ob3dobPVCKeWDC145Wte5VPJ%2Fr9p9khCXmJ9hCfa5BM3EH2V2Vz1wfKjTBNW6%2FKkFMXXzVjJvLksRqW3vWdPOdG7%2BH%2FI0ZCm00yqDIkPA0WD4JUkkLZa6YsxTucXs5YdpmFoXvPA%2BdOhDyttkLziTn%2BSTvxeQ%2FJbe7vi%2BPundWuTRqUJcKSv6KwU3jKvkiDfMEzYvm405gXYN6CCxIIDIsqYZ%2BH%2B5lVvDGpORtSANDgNBV6glz8TXhym5ueXcU%2BO8d6k9Qtu2C3XJAtoOhWN86HqcOPFYK3RcAnzpqArA%2FmYFilrMZ9k3tluYeR92hSkGRowmqUF%2B7zFvNBnqXu1%2BXgLpMzx3CO2T8htywrc6tjA68c%2FRw3hb8rdFsuoFkmJRp7Xp5mpGgTggOrppMMKW7k84GOpcB0SGKn5JY%2FULA%2FAPvwqQW%2FUBnv9vn9yZPu7Otz3ssukitvtg31LEvU0IlXuo9GYwmnr1%2Bs8ACGI9%2BtX8qB8Yz8QLnDNhh4KSla5%2FwDSdjpVNZWZQapvePmO0itp%2B6C1f8%2FoGuIWP6KCsSCUD%2FfpJM6F26Ja9BOr7kpOpWcd4Ju1tKaZ4x6BwYemVlUWZRVLyPPCo1Bh2fRg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=facd0ac260623e44591633fade42e2e45e81b17364d35e5c632aca94b46fb79d",
+          "secureBundleMigrationProxyUrl": "https://datastax-cluster-config-prod.s3.us-east-2.amazonaws.com/fd1397d0-238e-447f-8069-3250b087c2f6-1/secure-connect-proxy-whatsappclone.zip?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIA2AIQRQ76QN3TMV5Y%2F20260326%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20260326T075136Z&X-Amz-Expires=300&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEPf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMiJIMEYCIQDJTOkyU88Psc5aaR1ihkeh6v%2FF7nWqxs5MtJe1njStiAIhAPKRJC2f1L0c5EkTsrsSlv%2FAURRcGHf2bYk%2BBU5lNv2%2FKogFCMD%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQAxoMNjg3NzY2MzQxNjI5IgwvZJLRhWy3lHmK3vQq3AQq%2FR0XvD12Z2xI%2FEWWFR2cS5tbe4XEyHvKvsCrJhxm%2F%2BgmMlaU9WDAOHbffWiRAtw6rXMgJzgheTSjZOzjhHhSke%2F%2FKRJT2KdOZ1bY1UextMOUVhoqdkJcg3%2FAhBO3wVv%2BLCBu8GJd9W0exsktZjlXvIBJXf5gBMSNlU%2BIoeh%2F%2BHHp1jMBP5gwgcqYdjWhRg8IjYVLX8GA%2F1D3iKNRiOVZbe3dvEnzKxba%2B2gQSPUlqcay63N3cbaxpwlBT%2BsedlfvpNlX%2FOKrm8LZjG02unt25t5rblOMjdqVRjYbtYXeLz1K3O6WtYXqGdO%2FFBE18JIqRwKx3qYsTtJ31pabxYCGaXnN8zQywj17yvVSnXz3ZxXS2XwjIblhzaO3mhKSr%2F7YiAFZoVfshx65JdrI37Ob3dobPVCKeWDC145Wte5VPJ%2Fr9p9khCXmJ9hCfa5BM3EH2V2Vz1wfKjTBNW6%2FKkFMXXzVjJvLksRqW3vWdPOdG7%2BH%2FI0ZCm00yqDIkPA0WD4JUkkLZa6YsxTucXs5YdpmFoXvPA%2BdOhDyttkLziTn%2BSTvxeQ%2FJbe7vi%2BPundWuTRqUJcKSv6KwU3jKvkiDfMEzYvm405gXYN6CCxIIDIsqYZ%2BH%2B5lVvDGpORtSANDgNBV6glz8TXhym5ueXcU%2BO8d6k9Qtu2C3XJAtoOhWN86HqcOPFYK3RcAnzpqArA%2FmYFilrMZ9k3tluYeR92hSkGRowmqUF%2B7zFvNBnqXu1%2BXgLpMzx3CO2T8htywrc6tjA68c%2FRw3hb8rdFsuoFkmJRp7Xp5mpGgTggOrppMMKW7k84GOpcB0SGKn5JY%2FULA%2FAPvwqQW%2FUBnv9vn9yZPu7Otz3ssukitvtg31LEvU0IlXuo9GYwmnr1%2Bs8ACGI9%2BtX8qB8Yz8QLnDNhh4KSla5%2FwDSdjpVNZWZQapvePmO0itp%2B6C1f8%2FoGuIWP6KCsSCUD%2FfpJM6F26Ja9BOr7kpOpWcd4Ju1tKaZ4x6BwYemVlUWZRVLyPPCo1Bh2fRg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=c50603c03abee37dda2df88d6984f287bbd9c833c36c86844835690ea1f01b6b",
+          "secureBundleUrl": "https://datastax-cluster-config-prod.s3.us-east-2.amazonaws.com/fd1397d0-238e-447f-8069-3250b087c2f6-1/secure-connect-whatsappclone.zip?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIA2AIQRQ76QN3TMV5Y%2F20260326%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20260326T075136Z&X-Amz-Expires=300&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEPf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMiJIMEYCIQDJTOkyU88Psc5aaR1ihkeh6v%2FF7nWqxs5MtJe1njStiAIhAPKRJC2f1L0c5EkTsrsSlv%2FAURRcGHf2bYk%2BBU5lNv2%2FKogFCMD%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQAxoMNjg3NzY2MzQxNjI5IgwvZJLRhWy3lHmK3vQq3AQq%2FR0XvD12Z2xI%2FEWWFR2cS5tbe4XEyHvKvsCrJhxm%2F%2BgmMlaU9WDAOHbffWiRAtw6rXMgJzgheTSjZOzjhHhSke%2F%2FKRJT2KdOZ1bY1UextMOUVhoqdkJcg3%2FAhBO3wVv%2BLCBu8GJd9W0exsktZjlXvIBJXf5gBMSNlU%2BIoeh%2F%2BHHp1jMBP5gwgcqYdjWhRg8IjYVLX8GA%2F1D3iKNRiOVZbe3dvEnzKxba%2B2gQSPUlqcay63N3cbaxpwlBT%2BsedlfvpNlX%2FOKrm8LZjG02unt25t5rblOMjdqVRjYbtYXeLz1K3O6WtYXqGdO%2FFBE18JIqRwKx3qYsTtJ31pabxYCGaXnN8zQywj17yvVSnXz3ZxXS2XwjIblhzaO3mhKSr%2F7YiAFZoVfshx65JdrI37Ob3dobPVCKeWDC145Wte5VPJ%2Fr9p9khCXmJ9hCfa5BM3EH2V2Vz1wfKjTBNW6%2FKkFMXXzVjJvLksRqW3vWdPOdG7%2BH%2FI0ZCm00yqDIkPA0WD4JUkkLZa6YsxTucXs5YdpmFoXvPA%2BdOhDyttkLziTn%2BSTvxeQ%2FJbe7vi%2BPundWuTRqUJcKSv6KwU3jKvkiDfMEzYvm405gXYN6CCxIIDIsqYZ%2BH%2B5lVvDGpORtSANDgNBV6glz8TXhym5ueXcU%2BO8d6k9Qtu2C3XJAtoOhWN86HqcOPFYK3RcAnzpqArA%2FmYFilrMZ9k3tluYeR92hSkGRowmqUF%2B7zFvNBnqXu1%2BXgLpMzx3CO2T8htywrc6tjA68c%2FRw3hb8rdFsuoFkmJRp7Xp5mpGgTggOrppMMKW7k84GOpcB0SGKn5JY%2FULA%2FAPvwqQW%2FUBnv9vn9yZPu7Otz3ssukitvtg31LEvU0IlXuo9GYwmnr1%2Bs8ACGI9%2BtX8qB8Yz8QLnDNhh4KSla5%2FwDSdjpVNZWZQapvePmO0itp%2B6C1f8%2FoGuIWP6KCsSCUD%2FfpJM6F26Ja9BOr7kpOpWcd4Ju1tKaZ4x6BwYemVlUWZRVLyPPCo1Bh2fRg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=45d2668091cbea2fa53393b6400d8b75ed4d494c4d8d019310b7fdeee3d11df1",
+          "status": "",
+          "streamingTenant": {
+            "streamingClusterName": "",
+            "streamingTenantName": ""
+          },
+          "targetAccount": "706273306522",
+          "tier": "serverless"
+        }
+      ],
+      "dbType": "vector",
+      "keyspace": "default_keyspace",
+      "keyspaces": [
+        "default_keyspace"
+      ],
+      "name": "whatsappclone",
+      "region": "us-east-2",
+      "tier": "serverless"
+    },
+    "lastUsageTime": "2026-03-26T07:45:06Z",
+    "metrics": {
+      "errorsTotalCount": 0,
+      "liveDataSizeBytes": 0,
+      "readRequestsTotalCount": 0,
+      "writeRequestsTotalCount": 0
+    },
+    "observedStatus": "ACTIVE",
+    "orgId": "5cb62d2d-be52-48ff-b33e-b13eefab38d0",
+    "ownerId": "40340639-b62f-4d35-a744-ef38d8f3ecf1",
+    "status": "ACTIVE",
+    "storage": {
+      "displayStorage": 10,
+      "nodeCount": 3,
+      "replicationFactor": 1,
+      "totalStorage": 5
+    },
+    "terminationTime": "0001-01-01T00:00:00Z"
+  }
+}

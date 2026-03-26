@@ -1,0 +1,96 @@
+﻿git : remote: error: GH
+013: Repository rule vi
+olations found for refs
+/heads/main.        
+At line:1 char:1
++ git push -u origin ma
+in 2>&1 | Out-File -Fil
+ePath push_error_utf8.t
+xt ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (remote: error   
+ : ...s/main.          
+  :String) [], Rem    o
+teException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+remote: 
+remote: - GITHUB PUSH P
+ROTECTION        
+remote:   ÔÇöÔÇöÔÇöÔÇöÔ
+ÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇö
+ÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇ
+öÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔ
+ÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇö
+ÔÇöÔÇöÔÇöÔÇöÔÇöÔÇö     
+   
+remote:     Resolve the
+ following violations b
+efore pushing again    
+    
+remote: 
+remote:     - Push cann
+ot contain secrets     
+   
+remote: 
+remote:             
+remote:      (?) Learn 
+how to resolve a blocke
+d push        
+remote:      https://do
+cs.github.com/code-secu
+rity/secret-scanning/wo
+rking-with-secret-scann
+ing-and-push-protection
+/working-with-push-prot
+ection-from-the-command
+-line#resolving-a-block
+ed-push        
+remote:             
+remote:             
+remote:       ÔÇöÔÇö Da
+tastax AstraCS Tokens Ô
+ÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇö
+ÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇ
+öÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔ
+ÇöÔÇöÔÇöÔÇö        
+remote:        location
+s:        
+remote:          - comm
+it: 666641ed506a57cd999
+2fa0488c0305cd05452a1  
+      
+remote:            path
+: server/get_endpoint.j
+s:4        
+remote:             
+remote:        (?) To p
+ush, remove secret from
+ commit(s) or follow th
+is URL to allow the sec
+ret.        
+remote:        https://
+github.com/Karaman65/wh
+atsapp-clone/security/s
+ecret-scanning/unblock-
+secret/3BTXjpw9PN4kA8X2
+ZHBChzDIRfO        
+remote:             
+remote: 
+remote: 
+To https://github.com/K
+araman65/whatsapp-clone
+.git
+ ! [remote rejected] ma
+in -> main (push declin
+ed due to repository ru
+le violations)
+error: failed to push s
+ome refs to 'https://gi
+thub.com/Karaman65/what
+sapp-clone.git'
